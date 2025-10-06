@@ -1,0 +1,101 @@
+/* Estilos base - Mobile First */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f0f0f0;
+  font-size: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  list-style: none;
+  background-color: #ddd;
+}
+
+nav li {
+  padding: 10px;
+}
+
+.tarjetas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.tarjeta {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* Breakpoint 768px */
+@media (min-width: 768px) {
+  body {
+    background-color: #e0f7fa;
+    font-size: 1.1rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  form {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+/* Breakpoint 992px */
+@media (min-width: 992px) {
+  .tarjetas {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Breakpoint 1200px */
+@media (min-width: 1200px) {
+  body {
+    background-color: #ffe0e0;
+    font-size: 1.2rem;
+  }
+}
+
+/* Estilos para impresión */
+@media print {
+  nav, .galeria {
+    display: none;
+  }
+
+  body {
+    background: white;
+    color: black;
+    font-size: 12pt;
+  }
+}
